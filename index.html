@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joy Castor | UI/UX Designer Portfolio</title>
+<meta name="description" content="Joy Castor is a UI/UX Designer and BS Information Technology student at Filamer Christian University, Roxas City. See her projects, skills, certificates and contact details.">
+<meta name="theme-color" content="#f5359b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Joy Castor | UI/UX Designer Portfolio">
+<meta property="og:description" content="Projects, skills, certificates and contact details of Joy Castor, UI/UX Designer and BSIT student.">
+<!-- After publishing, replace the og:image link below with the full web address of the picture, for example https://yourname.github.io/joy-portfolio/assets/profile.jpg -->
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');window.addEventListener('load',function(){setTimeout(function(){if(!window.__rv){document.documentElement.classList.remove('js');}},3000);});</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="#home" aria-label="Joy Castor, back to home"><img src="assets/logo.png" alt="" width="52" height="52"></a>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#docs">Documents</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- 1. HERO -->
+<section id="home" class="hero">
+  <div class="portrait" id="portrait">
+    <div class="photo" id="photoSpot" tabindex="0" aria-label="Profile portrait. Move the mouse or finger over it to reveal the other portrait.">
+      <img class="img-avatar" src="assets/profile-cartoon.jpg" alt="Illustrated avatar of Joy Castor in her Filamer Christian University uniform">
+      <img class="img-photo" src="assets/profile.jpg" alt="Portrait of Joy Castor" onerror="this.remove();this.parentNode.classList.add('no-img');this.parentNode.textContent='JC'">
+      <span class="ring" aria-hidden="true"></span>
+    </div>
+    <button type="button" class="switch" id="switchPortrait" aria-pressed="false">
+      <span class="sw-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h12l-3-3M17 17H5l3 3"/></svg></span>
+      <span class="sw-text"><b id="switchLabel">Show avatar</b><small>Switch portrait</small></span>
+    </button>
+  </div>
+  <div>
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>Joy Castor</h1>
+    <p class="role">Aspiring UI/UX Designer</p>
+    <p class="pitch">I design and build clean, responsive, user-friendly websites that turn ideas into working digital experiences. From planning the layout to polishing every button and page, I focus on interfaces that look good, feel easy to use, and work on any screen.</p>
+    <ul class="chips">
+      <li>UI/UX Design</li>
+      <li>HTML, CSS &amp; JavaScript</li>
+      <li>BSIT at Filamer Christian University</li>
+      <li>Roxas City, Philippines</li>
+    </ul>
+    <div class="links">
+      <a class="btn" href="docs/resume.pdf" download>Download resume (PDF)</a>
+      <a class="btn alt has-icon" href="https://www.linkedin.com/in/joy-castor-b0404a3bb" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+      <a class="btn alt has-icon" href="https://github.com/Joyaaa23" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+    </div>
+  </div>
+</section>
+
+<!-- 1B. ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p class="sub">A little about who I am outside of school and work.</p>
+  <div class="about-grid">
+    <div class="about-text">
+      <figure class="about-photo"><img src="assets/about.jpg" alt="Joy smiling at a table in a café" loading="lazy"></figure>
+      <p>Outside of school, I crochet and sell my handmade work, which has taught me patience and attention to detail. I enjoy hiking, traveling and listening to music, and I share my days with my two dogs, Luffy and Callie. I also like watching anime and horror movies, and I value quiet time alone to recharge.</p>
+      <p>I'm eager to keep learning and to take on internships and projects that help me grow toward becoming a UI/UX designer.</p>
+      <h3 class="about-sub">Beyond the screen</h3>
+      <ul class="chips">
+        <li>Crochet &amp; selling my work</li>
+        <li>Hiking</li>
+        <li>Traveling</li>
+        <li>Music</li>
+        <li>Anime</li>
+        <li>Horror movies</li>
+        <li>Dogs: Luffy &amp; Callie</li>
+        <li>Quiet time alone</li>
+      </ul>
+    </div>
+    <ol class="timeline">
+      <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></span><span class="when">2024 to Present</span><b>BS Information Technology</b><span>Filamer Christian University</span></li>
+      <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span class="when">2024 to 2026</span><b>Student Assistant</b><span>Filamer Christian University. Kept records, managed office supplies and trained new student assistants.</span></li>
+      <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><span class="when">2022 to 2024</span><b>Senior High School, Humanities and Social Sciences</b><span>Roxas City School for Philippine Craftsmen. Academic Excellence Awardee, With High Honors.</span></li>
+      <li><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-2v14c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></svg></span><span class="when">2020 to 2022</span><b>Private Tutor</b><span>Roxas City. Wrote lesson plans and tracked student progress.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 2. SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">Grouped by area and rated by familiarity, not percentages.</p>
+  <div class="legend" role="group" aria-label="Filter skills by level">
+    <button type="button" class="tier lvl all" data-level="all" aria-pressed="true">All</button>
+    <button type="button" class="tier t0 lvl" data-level="t0" aria-pressed="false">Currently Learning</button>
+    <button type="button" class="tier t1 lvl" data-level="t1" aria-pressed="false">Familiar</button>
+    <button type="button" class="tier t2 lvl" data-level="t2" aria-pressed="false">Working</button>
+    <button type="button" class="tier t3 lvl" data-level="t3" aria-pressed="false">Comfortable</button>
+  </div>
+  <p id="skillEmpty" class="skill-empty" role="status" aria-live="polite" hidden>No skills at this level yet.</p>
+  <div class="matrix">
+    <div class="card"><h3>Languages</h3>
+      <div class="skill">HTML <span class="tier t2">Working</span></div>
+      <div class="skill">CSS <span class="tier t2">Working</span></div>
+      <div class="skill">Python <span class="tier t1">Familiar</span></div>
+      <div class="skill">JavaScript <span class="tier t1">Familiar</span></div>
+    </div>
+    <div class="card"><h3>Frameworks</h3>
+      <div class="skill">Django <span class="tier t1">Familiar</span></div>
+    </div>
+    <div class="card"><h3>Databases</h3>
+      <div class="skill">SQL <span class="tier t1">Familiar</span></div>
+      <div class="skill">PostgreSQL <span class="tier t0">Currently Learning</span></div>
+      <div class="skill">MySQL <span class="tier t1">Familiar</span></div>
+    </div>
+    <div class="card wide"><h3>Tools</h3>
+      <div class="skills-grid">
+      <div class="skill">Git <span class="tier t0">Currently Learning</span></div>
+      <div class="skill">Visual Studio Code <span class="tier t0">Currently Learning</span></div>
+      <div class="skill">XAMPP <span class="tier t1">Familiar</span></div>
+      <div class="skill">Microsoft Word <span class="tier t1">Familiar</span></div>
+      <div class="skill">Microsoft PowerPoint <span class="tier t1">Familiar</span></div>
+      <div class="skill">Microsoft Excel <span class="tier t1">Familiar</span></div>
+      <div class="skill">Canva <span class="tier t1">Familiar</span></div>
+      <div class="skill">Figma <span class="tier t1">Familiar</span></div>
+      <div class="skill">Adobe Photoshop <span class="tier t1">Familiar</span></div>
+      <div class="skill">Basic computer troubleshooting <span class="tier t1">Familiar</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. PROJECTS -->
+<section id="projects">
+  <h2>Flagship Projects</h2>
+  <p class="sub">Two academic projects, from problem to result.</p>
+
+  <article class="case">
+    <header><h3>FCU SmartFind</h3></header>
+    <ul class="tags"><li>UI/UX Design</li><li>Page layouts</li><li>Forms &amp; navigation</li><li>Consistent visual style</li></ul>
+    <div class="gallery">
+      <figure><img src="assets/smartfind-1.png" alt="Item inventory" loading="lazy"><figcaption>Item inventory</figcaption></figure>
+      <figure><img src="assets/smartfind-2.png" alt="Log asset record form" loading="lazy"><figcaption>Log asset record form</figcaption></figure>
+      <figure><img src="assets/smartfind-3.png" alt="Item categories" loading="lazy"><figcaption>Item categories</figcaption></figure>
+    </div>
+    <div class="case-body">
+      <div><h4>The problem</h4><p>The system needed a user-friendly and organized interface that would make it easier for users to navigate, manage inventory records, and access different features.</p></div>
+      <div><h4>Architecture &amp; tech stack</h4><p>Contributed to the user interface and user experience design, focusing on layout, visual consistency, navigation, and usability.</p></div>
+      <div><h4>My contributions</h4><ul><li>Designed the user interface (UI) and user experience (UX).</li><li>Created page layouts and organized system elements.</li><li>Designed buttons, forms, and navigation components.</li><li>Ensured consistent colors, fonts, and visual elements.</li><li>Focused on making the system user-friendly and easy to navigate.</li></ul></div>
+      <div><h4>Results &amp; testing</h4><p>Improved the system's visual presentation and usability through organized layouts and consistent design. Helped ensure that users could navigate the system easily and interact with its features.</p></div>
+      <div class="learned"><h4>What I learned</h4><p>Consistent colors, fonts and layouts make a system much easier to use. Designing the forms, buttons and navigation taught me to think about how people move through a system and manage records.</p></div>
+    </div>
+    <footer>
+      <a class="btn" href="https://filamer-feedback.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+      <a class="btn alt" href="https://github.com/ccruzburnryan-cmyk/filamer-feedback" target="_blank" rel="noopener">Repository</a>
+    </footer>
+  </article>
+
+  <article class="case">
+    <header><h3>Loop &amp; Love</h3></header>
+    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>UI/UX Design</li><li>E-commerce</li></ul>
+    <div class="gallery">
+      <figure><img src="assets/loop-love-1.png" alt="Home page" loading="lazy"><figcaption>Home page</figcaption></figure>
+      <figure><img src="assets/loop-love-2.png" alt="Shop page" loading="lazy"><figcaption>Shop page</figcaption></figure>
+      <figure><img src="assets/loop-love-3.png" alt="Landing page" loading="lazy"><figcaption>Landing page</figcaption></figure>
+      <figure><img src="assets/loop-love-4.png" alt="Thank-you page" loading="lazy"><figcaption>Thank-you page</figcaption></figure>
+    </div>
+    <div class="case-body">
+      <div><h4>The problem</h4><p>Needed to create a functional and visually appealing e-commerce website that provides users with an easy and convenient online shopping experience.</p></div>
+      <div><h4>Architecture &amp; tech stack</h4><p>Designed and developed the website using HTML, CSS, and JavaScript to create the website layout, styling, navigation, and interactive features.</p></div>
+      <div><h4>My contributions</h4><ul><li>Designed the overall UI/UX of the website.</li><li>Created the website layout, pages, and visual elements.</li><li>Developed the front-end code to make the design functional.</li><li>Implemented navigation, buttons, and interactive components.</li><li>Worked through coding challenges to make the website work as intended.</li></ul></div>
+      <div><h4>Results &amp; testing</h4><p>Successfully developed a functional e-commerce website with a consistent design and user-friendly interface. Tested the website's features and fixed coding issues to improve its functionality and user experience.</p></div>
+      <div class="learned"><h4>What I learned</h4><p>Turning a design into working code takes testing. Building the layout, navigation and buttons in HTML, CSS and JavaScript, and fixing coding issues along the way, taught me how to debug and keep a design consistent across pages.</p></div>
+    </div>
+    <footer>
+      <a class="btn" href="assets/loop-love-demo.mp4" data-video="assets/loop-love-demo.mp4">Watch demo</a>
+      <a class="btn alt" href="https://github.com/Joyaaa23/Loop-Love" target="_blank" rel="noopener">Repository</a>
+    </footer>
+  </article>
+</section>
+
+<!-- 4. DOCUMENTS -->
+<section id="docs">
+  <h2>Documents</h2>
+  <p class="sub">My resume, cover letter and a sample of my technical writing.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-t="p1" id="tab-p1" aria-controls="p1">Resume</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="p2" id="tab-p2" aria-controls="p2">Cover Letter</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="p3" id="tab-p3" aria-controls="p3">SOP</button>
+  </div>
+
+  <div class="panel on" id="p1" role="tabpanel" aria-labelledby="tab-p1">
+    <h3>Resume (ATS-friendly)</h3>
+    <p><b>Administrative Assistant</b> · BS Information Technology student, Filamer Christian University</p>
+    <div class="facts">
+      <div><h4>Experience</h4><p>Student Assistant, Filamer Christian University (2024 to 2026)<br>Private Tutor, Roxas City (2020 to 2022)</p></div>
+      <div><h4>Projects &amp; training</h4><p>Personal portfolio website (HTML &amp; CSS)<br>Adobe Photoshop workshop<br>UI/UX prototype in Figma</p></div>
+      <div><h4>Core skills</h4><p>Administrative and clerical support, records organization, data encoding, Microsoft Word and PowerPoint, Canva, basic troubleshooting</p></div>
+      <div><h4>Achievement</h4><p>SHS Academic Excellence Awardee, With High Honors, A.Y. 2022 to 2024</p></div>
+    </div>
+    <a class="btn" href="docs/resume.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="panel letter" id="p2" role="tabpanel" aria-labelledby="tab-p2">
+    <h3>Cover Letter</h3>
+    <p>Dear Hiring Manager,</p>
+    <p>I am writing to express my interest in an Administrative Assistant position. I am a third-year Bachelor of Science in Information Technology student at Filamer Christian University, and I have spent the past two years working as a student assistant on campus. My resume is attached for your review.</p>
+    <p>In that role, I maintained organized records and documentation, managed office-supply inventory, handled encoding, photocopying and scanning, and trained new student assistants on procedures and university policies. Before that, I worked as a private tutor, where I wrote customized lesson plans and monitored student progress. These experiences taught me to stay organized, communicate clearly, and follow through on my tasks.</p>
+    <p>My IT studies add to this foundation. I am comfortable with Microsoft Word and PowerPoint and Canva, and I have built web projects, including a lost-and-found system and a crochet online shop. I enjoy learning new tools and turning them into practical solutions for a team.</p>
+    <p>Thank you for your time and consideration. I would welcome the chance to discuss how I can contribute to your organization.</p>
+    <p>Sincerely,<br><b>Joy Castor</b><br>joycastor86@gmail.com</p>
+    <a class="btn" href="docs/cover-letter.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="panel" id="p3" role="tabpanel" aria-labelledby="tab-p3">
+    <h3>SOP: Updating and Publishing the Portfolio Website</h3>
+    <p><b>Purpose:</b> To keep the portfolio website accurate and working by following the same steps every time it is edited, tested and published.</p>
+    <p><b>Scope:</b> Applies to anyone who maintains the Joy Castor portfolio (index.html, style.css, script.js and the assets and docs folders).</p>
+    <p><b>Tools needed:</b> Visual Studio Code with the Live Server extension, a web browser, a Formspree account, and a GitHub account.</p>
+    <ol>
+      <li><b>Open the project.</b> Open the <b>joy-portfolio</b> folder in Visual Studio Code.</li>
+      <li><b>Preview the site.</b> Right-click <b>index.html</b> and choose <b>Open with Live Server</b>. The page refreshes every time you save.</li>
+      <li><b>Edit text.</b> In <b>index.html</b>, find the section by its id (home, skills, projects, docs, certificates or contact), change the text between the tags, and save.</li>
+      <li><b>Update links.</b> Change the <b>href</b> of the LinkedIn, GitHub, Live demo and Repository buttons to the new addresses.</li>
+      <li><b>Add or change a skill.</b> Copy one <b>skill</b> line in the Skills section, change the name, and set the level class: t0 Currently Learning, t1 Familiar, t2 Working, t3 Comfortable.</li>
+      <li><b>Add a certificate.</b> Save the image in <b>assets</b>, copy one <b>cert</b> block in the Certificates section, and change the file name (in two places), the title and the description.</li>
+      <li><b>Add project screenshots.</b> Save the image in <b>assets</b>, copy one <b>figure</b> inside the project gallery, and change the file name and the caption.</li>
+      <li><b>Replace the demo video.</b> Save the new MP4 in <b>assets</b> as <b>loop-love-demo.mp4</b>.</li>
+      <li><b>Change a downloadable PDF.</b> Replace the file in <b>docs</b> using the same name. The download buttons use a copy stored in <b>script.js</b>, so also paste the new file as Base64 text into the matching entry of the <b>PDFS</b> list at the bottom of that file.</li>
+      <li><b>Change the contact form.</b> Create a form at formspree.io and paste its link into the <b>FORMSPREE_URL</b> line near the top of <b>script.js</b>.</li>
+      <li><b>Test everything.</b> Check that menu links scroll to the right sections, tabs switch, buttons open or download, popups open and close, and a test message reaches Gmail. Then check the phone view using the browser Inspect tool (device toolbar).</li>
+      <li><b>Publish.</b> Upload the whole folder to a GitHub repository, open <b>Settings</b>, then <b>Pages</b>, choose the main branch and the root folder, and save. Open the published link and repeat the test.</li>
+    </ol>
+    <p><b>Reminder:</b> Never remove the Formspree link or the docs and assets folders, or the form and downloads will stop working.</p>
+    <a class="btn" href="docs/developer-guide.pdf" download>Download PDF</a>
+  </div>
+</section>
+
+<!-- 4B. CERTIFICATES -->
+<section id="certificates">
+  <h2>Certificates &amp; Achievements</h2>
+  <p class="sub">Training I have completed and academic honors I have received. Click a picture to view it larger.</p>
+
+  <ul class="cert-stats" aria-label="Summary">
+    <li><b>4</b><span>Certificates</span></li>
+    <li><b>3</b><span>Academic honors</span></li>
+    <li><b>3</b><span>Issuing schools &amp; programs</span></li>
+  </ul>
+
+  <div class="cert-filters" role="group" aria-label="Filter certificates">
+    <button type="button" class="filter" data-filter="all" aria-pressed="true">All (7)</button>
+    <button type="button" class="filter" data-filter="certificate" aria-pressed="false">Certificates (4)</button>
+    <button type="button" class="filter" data-filter="achievement" aria-pressed="false">Achievements (3)</button>
+  </div>
+
+  <div class="cert-group" data-type="certificate">
+    <h3 class="group-title">Certificates</h3>
+    <div class="issuer">
+      <h4 class="issuer-name">Cisco Networking Academy <span class="count">3</span></h4>
+      <div class="certs">
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/certificate-1.jpg" aria-label="View English for IT 1 certificate"><img src="assets/certificate-1.jpg" alt="Certificate of completion: English for IT 1" loading="lazy"></button>
+        <figcaption><span class="kind">Certificate of Completion</span><b>English for IT 1</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>24 Nov 2026</span></figcaption>
+      </figure>
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/certificate-2.jpg" aria-label="View English for IT 2 certificate"><img src="assets/certificate-2.jpg" alt="Certificate of completion: English for IT 2" loading="lazy"></button>
+        <figcaption><span class="kind">Certificate of Completion</span><b>English for IT 2</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>24 Nov 2026</span></figcaption>
+      </figure>
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/certificate-3.jpg" aria-label="View Creating Compelling Reports certificate"><img src="assets/certificate-3.jpg" alt="Certificate of completion: Creating Compelling Reports" loading="lazy"></button>
+        <figcaption><span class="kind">Certificate of Completion</span><b>Creating Compelling Reports</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>24 Nov 2026</span></figcaption>
+      </figure>
+      </div>
+    </div>
+    <div class="issuer">
+      <h4 class="issuer-name">Filamer Christian University, College of Computer Studies <span class="count">1</span></h4>
+      <div class="certs">
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/certificate-4.jpg" aria-label="View Fundamentals of Photoshop and Design Workshop certificate"><img src="assets/certificate-4.jpg" alt="Certificate of completion: Fundamentals of Photoshop and Design Workshop" loading="lazy"></button>
+        <figcaption><span class="kind">Certificate of Completion</span><b>Fundamentals of Photoshop and Design Workshop</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>2-day workshop</span><span class="desc">Layer management, masking, typography and image correction.</span></figcaption>
+      </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="cert-group" data-type="achievement">
+    <h3 class="group-title">Achievements</h3>
+    <div class="issuer">
+      <h4 class="issuer-name">Roxas City School for Philippine Craftsmen <span class="count">3</span></h4>
+      <div class="certs">
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/achievement-1.jpg" aria-label="View With High Honors certificate"><img src="assets/achievement-1.jpg" alt="Academic achievement: With High Honors" loading="lazy"></button>
+        <figcaption><span class="kind">Certificate of Recognition</span><b>With High Honors</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>Feb 23, 2024</span><span class="desc">Second Quarter, School Year 2023 to 2024.</span></figcaption>
+      </figure>
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/achievement-2.jpg" aria-label="View With Honors certificate"><img src="assets/achievement-2.jpg" alt="Academic achievement: With Honors" loading="lazy"></button>
+        <figcaption><span class="kind">Certificate of Recognition</span><b>With Honors</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>Dec 5, 2023</span><span class="desc">First Quarter, School Year 2023 to 2024.</span></figcaption>
+      </figure>
+      <figure class="cert">
+        <button class="cert-img" type="button" data-full="assets/achievement-3.jpg" aria-label="View With Honors, Grade 11 HumSS certificate"><img src="assets/achievement-3.jpg" alt="Academic achievement: With Honors, Grade 11 HumSS" loading="lazy"></button>
+        <figcaption><span class="kind">Certificates of Recognition</span><b>With Honors, Grade 11 HumSS</b><span class="meta"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"/></svg>A.Y. 2022 to 2023</span><span class="desc">Quarterly honors, Grade 11 HumSS.</span></figcaption>
+      </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTACT -->
+<section id="contact">
+  <h2>Let's work together</h2>
+  <p class="sub">Have an internship, project, or question? Send me a message.</p>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Get in touch</h3>
+      <p>Whether it's an internship, a project, or a quick question, I would love to hear from you. Send me a message and I will get back to you as soon as I can.</p>
+      <a class="info-card" id="emailCard" href="https://mail.google.com/mail/?view=cm&fs=1&to=joycastor86@gmail.com&su=Hello%20Joy" target="_blank" rel="noopener">
+        <span class="info-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span>
+        <span><small>Email</small><b>joycastor86@gmail.com</b></span>
+      </a>
+      <a class="info-card" href="tel:+639914834229">
+        <span class="info-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+        <span><small>Call or text</small><b>+63 991 483 4229</b></span>
+      </a>
+      <div class="info-card static">
+        <span class="info-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span>
+        <span><small>Location</small><b>Roxas City, Capiz, Philippines</b></span>
+      </div>
+      <a class="info-card" href="https://github.com/Joyaaa23" target="_blank" rel="noopener">
+        <span class="info-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+        <span><small>GitHub</small><b>@Joyaaa23</b></span>
+      </a>
+      <a class="info-card" href="https://www.linkedin.com/in/joy-castor-b0404a3bb" target="_blank" rel="noopener">
+        <span class="info-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+        <span><small>LinkedIn</small><b>Joy Castor</b></span>
+      </a>
+    </div>
+
+    <form id="f">
+      <h3>Send a message</h3>
+      <input id="n" name="name" placeholder="Your name" required>
+      <input id="e" name="email" type="email" placeholder="Your email" required>
+      <textarea id="m" name="message" rows="6" placeholder="Your message" required></textarea>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <button class="btn" type="submit" id="send">Send message</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="foot-inner">
+    <div class="foot-brand"><a class="foot-logo" href="#home" aria-label="Back to home"><img src="assets/logo.png" alt="" width="56" height="56"></a><div class="foot-name"><b>Joy Castor</b><span>Aspiring UI/UX Designer</span></div></div>
+    <div class="foot-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#docs">Documents</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="foot-social">
+      <a href="https://github.com/Joyaaa23" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a href="https://www.linkedin.com/in/joy-castor-b0404a3bb" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>&copy; 2026 Joy Castor. All rights reserved.</span>
+    <a href="#home">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden>
+  <div class="lb-box" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <button type="button" class="close" aria-label="Close">&times;</button>
+    <img alt="">
+  </div>
+</div>
+
+<div id="videoModal" class="lightbox" hidden>
+  <div class="lb-box video-box" role="dialog" aria-modal="true" aria-label="Demo video">
+    <button type="button" class="close" aria-label="Close">&times;</button>
+    <video controls playsinline preload="none" poster="assets/loop-love-demo-poster.jpg"></video>
+    <p class="video-msg" hidden>The demo video is not available right now.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
